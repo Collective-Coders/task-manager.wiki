@@ -1,3 +1,7 @@
 Below, I've taken pictures of some of the initial drawings for this project.
 
-![Concept Drawing](https://drive.google.com/file/d/0B3noE1x-czWoV25pb1FKaEZPU0E/view?usp=sharing)
+### 'Story' Layout
+![Concept Drawing](https://github.com/Collective-Coders/task-manager/blob/master/img/Story%20Layout%2C%20Concept%20Drawing.png)
+
+### Draft Layout of Webserver
+![Concept Drawing](https://github.com/Collective-Coders/task-manager/blob/master/img/UI%2C%20Concept%20Drawing.png)
